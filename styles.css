@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: rgb(210, 81, 81);
+}
+
+button {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;
+}
+
+/* NAVIGATION */
+
+nav ul {
+  list-style: none;
+}
+
+.mobile--menu {
+  display: none;
+}
+
+.burger--menu {
+  display: none;
+}
+
+
+.burger--menu span {
+  display: block;
+  width: 30px;
+  height: 0.2rem;
+  background-color: #000;
+ margin-bottom: 0.3rem;
+ border-radius: 0.2rem;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 2rem 1.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(210, 81, 81);
+  font-size: 1.2rem;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  display: block;
+  visibility: hidden;
+  width: 0px;
+  height: 2px;
+  position: absolute;
+  bottom: -0.2rem;
+}
+
+nav a:hover::after {
+  visibility: visible;
+  width: 100%;
+  background: black;
+  transition: all 300ms ease-in;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* HERO */
+
+main {
+  min-height: 60vh;
+  position: relative;
+}
+
+main img {
+  width: 100%;
+  object-fit: cover;
+  height: auto; /* might change the image */
+}
+
+.darkener {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+}
+
+.main--content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 1;
+}
+
+.main--content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.main--content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.main--content button {
+  font-size: 1.2rem;
+
+}
+
+
+/* CARDS */
+
+/* ABOUT */
+
+/* FOOTER */
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  .burger--menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    cursor: pointer;
+  }
+}
