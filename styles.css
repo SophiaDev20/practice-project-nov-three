@@ -1,7 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
 * {
   margin: 0;
   padding: 0;
-  color: rgb(210, 81, 81);
+  color: rgb(165, 33, 33);
+  font-family: "Playfair Display", serif;
 }
 
 button {
@@ -53,7 +57,7 @@ nav ul {
 
 nav a {
   text-decoration: none;
-  color: rgb(210, 81, 81);
+  color: rgb(165, 33, 33);
   font-size: 1.2rem;
   position: relative;
 }
@@ -90,7 +94,7 @@ main {
 main img {
   width: 100%;
   object-fit: cover;
-  height: auto; /* might change the image */
+  height: auto; 
 }
 
 .darkener {
@@ -115,11 +119,13 @@ main img {
 .main--content h1 {
   font-size: 3rem;
   margin-bottom: 1rem;
+  color: white;
 }
 
 .main--content p {
   font-size: 1.2rem;
   margin-bottom: 1.5rem;
+  color: white;
 }
 
 .main--content button {
@@ -130,7 +136,91 @@ main img {
 
 /* CARDS */
 
+
+#products {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+#products .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.product--card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  box-shadow: rgba(67, 71, 85, 0.27) 0px 0px 0.25em,
+   rgba(90, 125, 188, 0.05) 0px 0.25em 1em;
+}
+
+.product--card a {
+  width: 100%;
+  height: 320px;
+}
+
+.product--card p {
+  visibility: hidden;
+  transition: all 300ms ease-in-out;
+  font-size: 1.2rem;
+}
+
+.product--card img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.product--card:hover p {
+  margin-top: 0.5rem;
+  color: rgb(165, 33, 33);
+  visibility: visible;
+}
+
+.product--card:hover a {
+ /* transform: scale(1.05%); */
+  transition: all 300ms ease-in-out;
+  z-index: -1;
+}
+
+.product--card span {
+  font-size: 2rem;
+  color: rgb(165, 33, 33);
+}
+
 /* ABOUT */
+
+#about {
+  width: 100%;
+  background-color: rgb(165, 33, 33);
+  
+}
+
+#about .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 6rem 1.5rem;
+}
+
+#about .container h2 {
+  font-size: 2.5rem;
+  color: white;
+}
+
+#about .container p {
+  font-size: 1.5rem;
+  color: white;
+  text-align: center;
+  max-width: 600px;
+}
 
 /* FOOTER */
 
